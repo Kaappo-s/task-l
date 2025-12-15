@@ -1,0 +1,95 @@
+/*
+Author: Kaappo Talvitie
+Date: 15.12.2025
+*/
+
+a {font-size: 20px}
+
+h1{
+    font-size: 50px;
+    text-align: center;
+    
+}
+
+body {
+  background-image: url('https://raw.githubusercontent.com/vheikkiniemi/BasicsOfWebDevelopment2025S/refs/heads/main/Assignments/example.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  background-size: 100% 100%;
+}
+
+p{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+.hero-section {
+  display: grid;
+  grid-template-areas:
+    "menu content";
+  grid-template-columns: 0fr 7fr;
+  gap: 3px;
+  background-color: rgb(0, 0, 0);
+  padding: 1px;
+}
+.hero-section div {
+  background-image: linear-gradient(to bottom, rgb(21, 24, 163), white);
+  padding: 2px;
+}
+.hero-section div.menu {
+  grid-area: menu;
+}
+.hero-section div.content {
+  grid-area: content;
+}
+.about-section {
+  display: grid;
+  grid-template-areas:
+    "menu content";
+  grid-template-columns: 0fr 7fr;
+  gap: 3px;
+  background-color: rgb(0, 0, 0);
+  padding: 1px;
+}
+.about-section div {
+  background-image: linear-gradient(to bottom, rgb(21, 24, 163), white);
+  padding: 2px;
+}
+.about-section div.menu {
+  grid-area: menu;
+}
+.about-section div.content {
+  grid-area: content;
+}
+
+.product-section {
+  display: grid;
+  grid-template-areas:
+    "menu content";
+  grid-template-columns: 0fr 7fr;
+  gap: 3px;
+  background-color: rgb(0, 0, 0);
+  padding: 1px;
+}
+.product-section div {
+  background-image: linear-gradient(to bottom, rgb(21, 24, 163), white);
+  padding: 2px;
+}
+.product-section div.menu {
+  grid-area: menu;
+}
+.product-section div.content {
+  grid-area: content;
+}
+
+p2{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+h3{
+    font-size: 30px; 
+}
+
